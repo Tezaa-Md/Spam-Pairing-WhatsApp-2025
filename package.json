@@ -7,7 +7,7 @@
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "author": "Dzaa",
+  "author": "DzaaCantRead",
   "license": "MIT",
   "dependencies": {
     "@whiskeysockets/baileys": "npm:@shennmine/baileys",
@@ -16,8 +16,5 @@
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
-  },
-  "engines": {
-    "node": ">=16.0.0"
   }
 }
