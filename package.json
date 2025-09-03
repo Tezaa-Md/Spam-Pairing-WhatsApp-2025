@@ -1,0 +1,23 @@
+{
+  "name": "Tools Spc",
+  "version": "1.0.0",
+  "description": "Spc WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Dzaa",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "npm:@shennmine/baileys",
+    "axios": "^1.6.0",
+    "pino": "^8.15.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
